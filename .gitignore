@@ -1,0 +1,9 @@
+/.musicdl_temp
+/build
+/dist
+/*.spec
+/.venv*/
+/gqb313/
+__pycache__/
+.DS_Store
+/已下载音乐/
